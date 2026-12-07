@@ -1,4 +1,4 @@
-# Controle de Despesas Pessoais
+#Controle de Despesas
 
 Aplicação desktop desenvolvida em Java para gerenciamento de despesas pessoais, permitindo cadastrar, visualizar, editar e excluir registros por meio de uma interface gráfica.
 
